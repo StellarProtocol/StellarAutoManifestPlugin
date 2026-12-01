@@ -139,5 +139,12 @@
   "am.q.superior": "Superior",
   "am.q.excellent": "Excellent",
   "am.q.epic": "Epic",
-  "am.q.immortal": "Immortal"
+  "am.q.immortal": "Immortal",
+  "am.targets.resetStored": "Reset stored",
+  "am.reset.title": "Reset stored targets?",
+  "am.reset.bodyOne": "The stored target goes back to waiting, so the next run looks for it again. The imprint stays in your pocket.",
+  "am.reset.bodyMany": "All {0} stored targets go back to waiting, so the next run looks for them again. The imprints stay in your pocket.",
+  "am.reset.warnOne": "Auto Manifest forgets it was its roll, so it will never swap it out. It counts as an imprint you already had.",
+  "am.reset.warnMany": "Auto Manifest forgets they were its rolls, so it will never swap them out. They count as imprints you already had.",
+  "am.reset.confirm": "Reset"
 }

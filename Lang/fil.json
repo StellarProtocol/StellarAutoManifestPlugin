@@ -139,5 +139,12 @@
   "am.q.superior": "Superior",
   "am.q.excellent": "Excellent",
   "am.q.epic": "Epic",
-  "am.q.immortal": "Immortal"
+  "am.q.immortal": "Immortal",
+  "am.targets.resetStored": "I-reset naitabi",
+  "am.reset.title": "I-reset ang mga naitabing target?",
+  "am.reset.bodyOne": "Babalik sa paghihintay ang naitabing target, kaya hahanapin ito ulit ng susunod na takbo. Mananatili ang imprint sa iyong bulsa.",
+  "am.reset.bodyMany": "Babalik sa paghihintay ang lahat ng {0} naitabing target, kaya hahanapin ulit ang mga ito ng susunod na takbo. Mananatili ang mga imprint sa iyong bulsa.",
+  "am.reset.warnOne": "Makakalimutan ng Auto Manifestation na roll nito iyon, kaya hindi na nito iyon papalitan. Ituturing itong imprint na mayroon ka na.",
+  "am.reset.warnMany": "Makakalimutan ng Auto Manifestation na mga roll nito ang mga iyon, kaya hindi na nito papalitan ang mga iyon. Ituturing ang mga ito na imprint na mayroon ka na.",
+  "am.reset.confirm": "I-reset"
 }

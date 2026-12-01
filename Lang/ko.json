@@ -139,5 +139,12 @@
   "am.q.superior": "우수",
   "am.q.excellent": "정예",
   "am.q.epic": "서사",
-  "am.q.immortal": "불멸"
+  "am.q.immortal": "불멸",
+  "am.targets.resetStored": "보관 초기화",
+  "am.reset.title": "보관된 목표를 초기화할까요?",
+  "am.reset.bodyOne": "보관된 목표가 대기 중으로 돌아가 다음 실행에서 다시 찾습니다. 각인은 보관함에 그대로 남습니다.",
+  "am.reset.bodyMany": "보관된 목표 {0}개가 모두 대기 중으로 돌아가 다음 실행에서 다시 찾습니다. 각인은 보관함에 그대로 남습니다.",
+  "am.reset.warnOne": "자동 현현은 그것이 자신이 얻은 결과라는 것을 잊으므로 절대 교체하지 않습니다. 원래 가지고 있던 각인으로 취급됩니다.",
+  "am.reset.warnMany": "자동 현현은 그것들이 자신이 얻은 결과라는 것을 잊으므로 절대 교체하지 않습니다. 원래 가지고 있던 각인으로 취급됩니다.",
+  "am.reset.confirm": "초기화"
 }

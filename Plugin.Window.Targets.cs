@@ -10,7 +10,8 @@ namespace Stellar.AutoManifest;
 ///   [4 px quality bar | imprint name | "v+" pill dropdown | waiting / stored / needs Lv N / locked badge | icon-only ✕]
 /// The quality bar takes the colour of the chosen minimum's quality; the dropdown lists exactly the game's rollable
 /// steps; ✕ removes at once. Rows are built ONCE into a fixed pool (<see cref="MaxTargets"/>) and read live. Under the
-/// list: "+ Add target" (left) and "Pocket N/M" (right, spec ⑨ — opens the pocket window, Plugin.Pocket.cs).
+/// list: "+ Add target" (left), "Reset stored" (spec ⑭, only while a row is stored — Plugin.ResetStored.cs) and
+/// "Pocket N/M" (right, spec ⑨ — opens the pocket window, Plugin.Pocket.cs).
 /// <para>⚠️ Toolkit-forced size: the approved row is a 26 px tile, but the framework's Pill dropdown trigger is a fixed
 /// 28 px, so the tile is 30 px (1 px above / below the trigger) and the pitch 32.</para>
 /// </summary>
@@ -24,6 +25,7 @@ public sealed partial class Plugin
     private const float TargetBadgeW = 96f;
     private const float AddTargetW  = 132f;
     private const float PocketPillW = 132f;
+    private const float ResetStoredW = 132f;
     private const float QualityBarW = 4f;
 
     private static readonly string[] NoOptions = { "—" };
@@ -48,6 +50,13 @@ public sealed partial class Plugin
         {
             PillButton(() => _loc.T(KeyAddTarget), PillKind.Neutral, OpenPicker, AddTargetW, PanelColor,
                 () => !Running && _catalogReady && _targets.Count < MaxTargets),
+            // spec ⑭: "Reset stored" (Plugin.ResetStored.cs), only while a row is stored; recessed during a run. Hidden =
+            // a 0-wide, 1-tall strut (NOT 0×0 — that one is flexible), so the pocket pill stays right-aligned, nothing jumps.
+            new ConditionalElement(ResetStoredShown, new SpacerElement(8f, PillH), new SpacerElement(0f, 1f)),
+            new ConditionalElement(ResetStoredShown,
+                PillButton(() => _loc.T(KeyResetStored), PillKind.Neutral, OnResetStoredClicked, ResetStoredW, PanelColor,
+                    () => !Running),
+                new SpacerElement(0f, 1f)),
             new SpacerElement(0f),
             PillButton(PocketPillLabel, PillKind.Neutral, OpenPocket, PocketPillW, PanelColor, CanOpenPocket),
         }, Gap: 0.01f),

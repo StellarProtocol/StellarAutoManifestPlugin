@@ -148,6 +148,14 @@ public sealed partial class Plugin
     private const string KeyEndSpecialBlockedOne   = "am.end.specialBlockedOne";
     private const string KeyEndSpecialBlockedMany  = "am.end.specialBlockedMany";
     private const string KeyEndSpecialUsed         = "am.end.specialUsed";
+    // Reset stored (spec ⑭, Plugin.ResetStored.cs)
+    private const string KeyResetStored    = "am.targets.resetStored";
+    private const string KeyResetTitle     = "am.reset.title";
+    private const string KeyResetBodyOne   = "am.reset.bodyOne";
+    private const string KeyResetBodyMany  = "am.reset.bodyMany";
+    private const string KeyResetWarnOne   = "am.reset.warnOne";
+    private const string KeyResetWarnMany  = "am.reset.warnMany";
+    private const string KeyResetConfirm   = "am.reset.confirm";
 
     // Category chips, in picker order; the game's own Lang('SeasonTalentAttrLibName_<id>') wins when it exists.
     private static readonly int[] CategoryLibIds = { 1001, 101, 102, 103, 104, 105 };

@@ -139,5 +139,12 @@
   "am.q.superior": "Superior",
   "am.q.excellent": "Excellent",
   "am.q.epic": "Epic",
-  "am.q.immortal": "Immortal"
+  "am.q.immortal": "Immortal",
+  "am.targets.resetStored": "Reset tersimpan",
+  "am.reset.title": "Reset target tersimpan?",
+  "am.reset.bodyOne": "Target tersimpan kembali menunggu, jadi putaran berikutnya mencarinya lagi. Imprint tetap di kantongmu.",
+  "am.reset.bodyMany": "Semua {0} target tersimpan kembali menunggu, jadi putaran berikutnya mencarinya lagi. Imprint tetap di kantongmu.",
+  "am.reset.warnOne": "Manifestasi Otomatis lupa bahwa itu hasilnya, jadi tidak akan pernah menukarnya. Itu dihitung sebagai imprint yang sudah kamu miliki.",
+  "am.reset.warnMany": "Manifestasi Otomatis lupa bahwa semuanya hasilnya, jadi tidak akan pernah menukarnya. Semuanya dihitung sebagai imprint yang sudah kamu miliki.",
+  "am.reset.confirm": "Reset"
 }
